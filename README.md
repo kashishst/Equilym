@@ -151,3 +151,12 @@ The selected Logistic Regression pipeline was evaluated on the separate held-out
 | Malignant Precision | 91.11% |
 | Malignant Recall | 97.62% |
 | Malignant F1-score
+
+## Key Features
+
+- Automated data exploration and visualization.
+- Comparison of multiple machine learning classifiers.
+- Stratified cross-validation for reliable model evaluation.
+- Saved machine learning pipeline for reuse.
+- Prediction script with input validation.
+- Reproducible training and evaluation workflow.
