@@ -1,0 +1,8 @@
+{
+    "model": "Logistic Regression",
+    "test_accuracy": 0.956140350877193,
+    "malignant_precision": 0.9111111111111111,
+    "malignant_recall": 0.9761904761904762,
+    "malignant_f1": 0.9425287356321839,
+    "malignant_false_negatives": 1
+}

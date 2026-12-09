@@ -1,0 +1,16 @@
+*
+!.gitignore
+
+!models/
+!models/model.joblib
+
+!outputs/
+!outputs/*.png
+!outputs/*.json
+!outputs/*.csv
+
+!example_input.txt
+!predict.py
+!README.md
+!requirements.txt
+!train.py
